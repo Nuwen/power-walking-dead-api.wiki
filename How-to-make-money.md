@@ -1,11 +1,13 @@
 ### Defining Success
 My goal is for this game's sales to cover the cost of another independent solo project. 
 
-### Advertisements - No fucking way
+### Forced Advertisements - not ideal
 
-Ads are not a good source of revenue. The monetary return of advertisements is piss compared to the value of turned-off customers. I believe that high user counts have intrinsic value in a highly social game (even if they present an operational debt). Mobile games larger than this one report Average Revenue per User @ $0.0003. Nope.
+Ads are not a good source of revenue. The monetary return of advertisements is low compared to the value of turned-off customers. Mobile games larger than this one report Average Revenue per User @ $0.0003. I believe that high user counts have intrinsic value in a social game (even if they present an operational debt).
 
-I don't think this game is well-suited to an ad-supported free client & paid ad-free client.  
+I don't think this game is well-suited to a passive ad-supported free client & paid ad-free client. 
+
+If ads are used, consumption needs to be totally voluntary. You can watch ads to accrue resources that are normally purchased.  
 
 ### Ask for money instead http://lunar.lostgarden.com/labels/business.html
 
